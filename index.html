@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donghee (Joy) Chae — Immunoengineering</title>
+<meta name="description" content="Donghee (Joy) Chae — undergraduate researcher in immunoengineering: stem cell immunomodulation, regulated cell death, engineered nanomaterials, and environmental immunotoxicology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#101419; --ink2:#19202A; --ink3:#242C38;
+  --paper:#FBFAF7; --paper2:#F3F1EB; --rule:#E0DDD4;
+  --text:#22262E; --muted:#6A7280; --faint:#9AA0A8;
+  --c1:#2F9E5E;  /* FITC 519 nm  — stem cell immunomodulation */
+  --c2:#E07B2C;  /* PE 578 nm    — cell death & nanomaterials */
+  --c3:#3C74C9;  /* PB 455 nm    — computational & in silico  */
+  --c4:#C0424E;  /* APC 660 nm   — environmental immunology   */
+  --disp:"Newsreader",Georgia,serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--paper);color:var(--text);font-family:var(--sans);font-size:15.5px;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 26px}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:60;background:rgba(251,250,247,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:56px}
+.nav .brand{font-family:var(--disp);font-size:19px;font-weight:600;letter-spacing:.01em;white-space:nowrap;text-decoration:none}
+.nav .brand span{color:var(--muted);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-left:8px}
+.nav ul{list-style:none;display:flex;gap:19px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a.lnk{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap;padding:4px 0;border-bottom:1.5px solid transparent}
+.nav a.lnk:hover,.nav a.lnk.on{color:var(--text);border-bottom-color:var(--text)}
+
+/* ---------- hero ---------- */
+.hero{background:var(--ink);color:#EDEBE6;padding:70px 0 0;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1fr 224px;gap:44px;align-items:end}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7D8794}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(40px,6.6vw,68px);line-height:1.02;letter-spacing:-.018em;margin:14px 0 0}
+.hero h1 em{font-style:italic;color:#B9C2CC}
+.thesis{font-family:var(--disp);font-size:clamp(17px,2.1vw,21px);line-height:1.5;color:#C7CDD5;margin-top:20px;max-width:33em}
+.thesis b{color:#fff;font-weight:500;font-style:italic}
+.hero-meta{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:#98A1AC}
+.hero-meta a{color:#B9C2CC}
+.portrait{margin-bottom:2px}
+
+/* spectral strip = the four research channels */
+.channels{margin-top:46px;border-top:1px solid #262E39;padding-top:0}
+.chan-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#262E39}
+.chan{background:var(--ink);padding:16px 14px 22px;text-decoration:none;display:block;border-top:3px solid var(--ch);transition:background .18s}
+.chan:hover,.chan:focus-visible{background:var(--ink2)}
+.chan .n{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ch)}
+.chan .t{font-family:var(--disp);font-size:16px;line-height:1.25;color:#E8E6E1;margin-top:7px;font-weight:400}
+.chan .w{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:#69727E;margin-top:9px;text-transform:uppercase}
+
+/* ---------- sections ---------- */
+section{padding:66px 0 8px}
+.sechead{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--rule);padding-bottom:9px;margin-bottom:26px}
+.sechead h2{font-family:var(--disp);font-size:27px;font-weight:500;letter-spacing:-.01em}
+.sechead .note{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--faint);text-transform:uppercase}
+.lede{font-family:var(--disp);font-size:18px;line-height:1.66;color:#39414D;max-width:36em}
+.lede + .lede{margin-top:14px}
+
+/* ---------- entries ---------- */
+.entry{display:grid;grid-template-columns:1fr 190px;gap:24px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.entry:last-child{border-bottom:0}
+.entry h3{font-size:15.5px;font-weight:600;letter-spacing:-.005em}
+.entry h3 .org{font-weight:400;color:var(--muted)}
+.entry .role{font-family:var(--disp);font-style:italic;color:#4C5563;font-size:15px;margin-top:1px}
+.entry p{font-size:14.5px;line-height:1.66;color:#414954;margin-top:6px;max-width:40em}
+.when{font-family:var(--mono);font-size:11.5px;letter-spacing:.03em;color:var(--muted);text-align:right;white-space:nowrap;padding-top:2px}
+.when i{display:block;font-style:normal;color:var(--faint);font-size:10.5px;margin-top:3px}
+
+/* ---------- research cards ---------- */
+.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.theme{border:1px solid var(--rule);background:#fff;padding:20px 20px 17px;text-decoration:none;display:flex;flex-direction:column;gap:9px;transition:border-color .18s,transform .18s;position:relative}
+.theme:hover,.theme:focus-visible{border-color:var(--ch);transform:translateY(-2px)}
+.theme .bar{position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:var(--ch)}
+.theme .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ch);text-transform:uppercase}
+.theme h3{font-family:var(--disp);font-size:21px;font-weight:500;line-height:1.2;letter-spacing:-.01em}
+.theme p{font-size:14px;line-height:1.6;color:#4C5563}
+.theme .kw{display:flex;flex-wrap:wrap;gap:5px;margin-top:3px}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:#4C5563;background:var(--paper2);border:1px solid var(--rule);padding:2.5px 7px;border-radius:2px}
+.theme .go{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--ch);text-transform:uppercase;margin-top:6px}
+
+/* ---------- drill-down panel ---------- */
+.panel{position:fixed;inset:0;z-index:80;background:var(--paper);overflow-y:auto;display:none}
+.panel.open{display:block}
+.panel-top{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.panel-top .wrap{display:flex;align-items:center;gap:16px;height:56px}
+.back{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:none;border:0;cursor:pointer;padding:6px 0}
+.back:hover{color:var(--text)}
+.panel-hd{border-left:3px solid var(--ch);padding:6px 0 6px 18px;margin:44px 0 30px}
+.panel-hd .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--ch);text-transform:uppercase}
+.panel-hd h2{font-family:var(--disp);font-size:clamp(28px,4.4vw,42px);font-weight:400;line-height:1.1;letter-spacing:-.02em;margin-top:8px}
+.panel-hd p{font-family:var(--disp);font-size:18px;line-height:1.62;color:#454E5B;margin-top:12px;max-width:36em}
+.qs{display:grid;gap:8px;margin:24px 0 40px;padding:18px 20px;background:#fff;border:1px solid var(--rule)}
+.qs .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.qs li{font-family:var(--disp);font-size:17px;font-style:italic;color:#39414D;list-style:none;padding-left:16px;position:relative}
+.qs li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:1px;background:var(--ch)}
+
+.proj{border-top:1px solid var(--rule);padding:30px 0}
+.proj-hd{display:grid;grid-template-columns:1fr 190px;gap:24px;align-items:start}
+.proj h3{font-family:var(--disp);font-size:22px;font-weight:500;line-height:1.24;letter-spacing:-.01em}
+.proj .where{font-size:13.5px;color:var(--muted);margin-top:5px}
+.proj .body{font-size:15px;line-height:1.68;color:#39414D;margin-top:12px;max-width:38em}
+.proj .body + .body{margin-top:9px}
+.mine{border-left:2px solid var(--ch);padding-left:14px;margin-top:14px}
+.mine .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ch)}
+.mine p{font-size:14.5px;line-height:1.62;color:#39414D;margin-top:4px;max-width:38em}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.status{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:2px;color:#fff;background:var(--ch);display:inline-block}
+.status.q{background:transparent;color:var(--ch);border:1px solid var(--ch)}
+
+/* ---------- figure placeholders ---------- */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:20px}
+figure{margin:0}
+.ph-box{border:1px dashed #C6C2B8;background:repeating-linear-gradient(135deg,#F7F5F0 0 9px,#F2F0EA 9px 18px);aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center}
+.ph-box .plus{width:26px;height:26px;border:1px solid #C6C2B8;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:15px;line-height:1;color:#9AA0A8;background:#fff}
+.ph-box .pin{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.ph-box .what{font-size:12.5px;color:#616872;line-height:1.4;max-width:23em}
+.ph-box code{font-family:var(--mono);font-size:10px;color:#8A9099;background:#fff;border:1px solid var(--rule);padding:2px 6px;word-break:break-all}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--rule);display:block;cursor:zoom-in;background:#fff}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:7px;line-height:1.45}
+figcaption b{color:#39414D;font-weight:600}
+
+/* ---------- publications ---------- */
+.pubgrp{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:22px 0 10px}
+.pub{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.pub .idx{font-family:var(--mono);font-size:12px;color:var(--faint);padding-top:2px}
+.pub .ti{font-family:var(--disp);font-style:italic;font-size:16px;color:#22262E;display:block;margin:3px 0}
+.pub .au{color:#5A626D;font-size:13.5px}
+.pub .au b{color:#101419;font-weight:600}
+.pub .vn{font-size:13px;color:var(--muted);margin-top:2px}
+.pub .vn a{color:var(--c3)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ch);margin-right:6px;vertical-align:middle}
+.foot{font-size:12.5px;color:var(--faint);margin-top:12px}
+
+/* ---------- awards ---------- */
+.award{display:grid;grid-template-columns:1fr 120px;gap:20px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.award h3{font-size:15px;font-weight:600}
+.award p{font-size:14px;color:#525A65;margin-top:3px}
+.award .amt{font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* ---------- skills ---------- */
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.skill{background:#fff;border:1px solid var(--rule);padding:15px 16px;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:border-color .18s,background .18s;display:flex;align-items:center;gap:14px}
+.skill:hover,.skill:focus-visible{border-color:#8A9099;background:#fff}
+.skill:hover .plusbtn{background:var(--text);color:#fff;border-color:var(--text)}
+.skill .txt{flex:1;min-width:0}
+.skill h3{font-size:14px;font-weight:600;line-height:1.3}
+.skill .lv{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--faint);text-transform:uppercase;margin-top:5px;display:block}
+.plusbtn{flex:none;width:28px;height:28px;border:1px solid var(--rule);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:16px;line-height:1;color:var(--muted);transition:all .18s}
+.modal-in .figs{margin-top:20px}
+.modal-in .chips{margin-top:14px}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:90;background:rgba(16,20,25,.62);display:none;align-items:center;justify-content:center;padding:24px}
+.modal.open{display:flex}
+.modal-in{background:var(--paper);max-width:760px;width:100%;max-height:86vh;overflow-y:auto;padding:30px 30px 34px;position:relative}
+.modal-in h3{font-family:var(--disp);font-size:26px;font-weight:500}
+.modal-in .sub{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-top:6px}
+.modal-in p.d{font-size:15px;line-height:1.66;color:#39414D;margin-top:14px}
+.x{position:absolute;top:14px;right:16px;background:none;border:0;font-size:22px;line-height:1;color:var(--muted);cursor:pointer}
+.x:hover{color:var(--text)}
+
+/* ---------- outreach / life ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--rule);padding:18px 19px}
+.card h3{font-size:15px;font-weight:600}
+.card .when2{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:3px}
+.card p{font-size:14px;line-height:1.62;color:#4C5563;margin-top:8px}
+.card a{color:var(--c3)}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+
+/* ---------- contact ---------- */
+.contact{background:var(--ink);color:#D8D6D1;margin-top:70px;padding:56px 0 40px}
+.contact h2{font-family:var(--disp);font-size:32px;font-weight:400;color:#F3F1EC}
+.contact .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px;margin-top:26px}
+.contact .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#69727E}
+.contact a{color:#D8D6D1;text-decoration:none;border-bottom:1px solid #3A424E}
+.contact a:hover{border-bottom-color:#D8D6D1}
+.contact .fine{margin-top:38px;border-top:1px solid #262E39;padding-top:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:#5C6572}
+
+:focus-visible{outline:2px solid var(--c3);outline-offset:2px}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .portrait{max-width:170px}
+  .chan-row{grid-template-columns:repeat(2,1fr)}
+  .themes{grid-template-columns:1fr}
+  .entry,.proj-hd,.award{grid-template-columns:1fr;gap:6px}
+  .when,.award .amt{text-align:left}
+  .when i{display:inline;margin-left:8px}
+  .nav ul{gap:15px}
+  .nav .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Donghee Chae<span>Joy</span></a>
+    <ul>
+      <li><a class="lnk" href="#about">About</a></li>
+      <li><a class="lnk" href="#research">Research</a></li>
+      <li><a class="lnk" href="#built">Built</a></li>
+      <li><a class="lnk" href="#publications">Publications</a></li>
+      <li><a class="lnk" href="#awards">Awards</a></li>
+      <li><a class="lnk" href="#skills">Skills</a></li>
+      <li><a class="lnk" href="#outreach">Outreach</a></li>
+      <li><a class="lnk" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Undergraduate researcher · Immunoengineering</p>
+        <h1>Donghee <em>(Joy)</em> Chae</h1>
+        <p class="thesis">I work on how a cell dies, how the immune system reads that death, and how a material can deliver that instruction to <b>one place, at one time</b>.</p>
+        <div class="hero-meta">
+          <span>Nano-Biomedicine Lab, Korea University</span>
+          <span>·</span>
+          <a href="mailto:chaedh1213@korea.ac.kr">chaedh1213@korea.ac.kr</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <figure data-img="img/profile/portrait.jpg">
+          <div class="ph-box" style="aspect-ratio:4/5;background:#19202A;border-color:#3C4653">
+            <span class="plus" style="background:#101419;border-color:#3C4653;color:#8A939E">+</span>
+            <span class="pin" style="color:#7D8794">Profile photo</span>
+            <span class="what" style="color:#8A939E">At the bench, working — not posed</span>
+            <code style="background:#101419;border-color:#2C3540;color:#69727E">img/profile/portrait.jpg</code>
+          </div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="channels">
+      <div class="chan-row">
+        <a class="chan" href="#r/immunomodulation" style="--ch:var(--c1)">
+          <div class="n">01</div>
+          <div class="t">Stem cell-based immunomodulation</div>
+          <div class="w">MSC · efferocytosis · macrophages</div>
+        </a>
+        <a class="chan" href="#r/nanomaterials" style="--ch:var(--c2)">
+          <div class="n">02</div>
+          <div class="t">Regulated cell death &amp; engineered nanomaterials</div>
+          <div class="w">Ferroptosis · scintillation · CAR-TAM</div>
+        </a>
+        <a class="chan" href="#r/computational" style="--ch:var(--c3)">
+          <div class="n">03</div>
+          <div class="t">Computational &amp; in silico modeling</div>
+          <div class="w">ADC response · RNA-seq · docking</div>
+        </a>
+        <a class="chan" href="#r/environmental" style="--ch:var(--c4)">
+          <div class="n">04</div>
+          <div class="t">Environmental exposure &amp; immune function</div>
+          <div class="w">Pb · PCB · antigen presentation</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="sechead"><h2>About</h2><span class="note">Updated Aug 2026</span></div>
+  <p class="lede">Senior at Korea University — health and environmental science, with a second degree in biomedical engineering. I spent 2025–2026 at the University of Iowa in the Ankrum Lab, where I ran my first project end to end. Now in the Nano-Biomedicine Lab at Korea University.</p>
+  <p class="lede">Two ideas hold the work together. <b>Regulated cell death</b> is not an endpoint but an instruction the immune system reads. And an instruction is only useful if it <b>arrives in one place, at one time</b> — so I build particles as well as assays.</p>
+  <p class="lede">The environmental training is not a detour. Exposure science taught me to treat immunity as something acted on from outside, which is exactly what I now ask of lead and PCBs in antigen-presenting cells.</p>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="sechead"><h2>Education</h2></div>
+  <div class="entry">
+    <div>
+      <h3>Korea University <span class="org">· Seoul, Republic of Korea</span></h3>
+      <p class="role">B.S. in Health and Environmental Science<br>B.E. in Biomedical Engineering (dual degree, admitted Dec 2023)</p>
+      <p>Dean's List, three semesters.</p>
+    </div>
+    <div class="when">Mar 2022 – Feb 2027<i>expected</i></div>
+  </div>
+  <div class="entry">
+    <div>
+      <h3>University of Iowa <span class="org">· Iowa City, IA, USA</span></h3>
+      <p class="role">Exchange Student, Roy J. Carver Department of Biomedical Engineering</p>
+      <p>Selected through the 3rd Korea–U.S. High-Tech Industry Youth Exchange Program (KIAT / MOTIE).</p>
+    </div>
+    <div class="when">Aug 2025 – May 2026</div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section id="research">
+  <div class="sechead"><h2>Research</h2><span class="note">Four channels · open one</span></div>
+  <p class="lede" style="margin-bottom:24px">Grouped by the question each project asks, not by the lab it sits in. Open a channel to see the projects, my role, and the figures.</p>
+  <div class="themes">
+    <a class="theme" href="#r/immunomodulation" style="--ch:var(--c1)"><span class="bar"></span>
+      <div class="k">01 · Immunomodulation</div>
+      <h3>Stem cell-based immunomodulation</h3>
+      <p>What a monocyte becomes after it eats a dying, cytokine-licensed MSC — and how far that immunosuppressive state travels.</p>
+      <div class="kw"><span class="tag">MSC</span><span class="tag">Efferocytosis</span><span class="tag">Monocyte</span><span class="tag">T-cell suppression</span></div>
+      <div class="go">3 projects →</div>
+    </a>
+    <a class="theme" href="#r/nanomaterials" style="--ch:var(--c2)"><span class="bar"></span>
+      <div class="k">02 · Materials</div>
+      <h3>Regulated cell death &amp; engineered nanomaterials</h3>
+      <p>Particles that decide where and when a cell dies: X-ray-triggered uncaging, iron payload as a ferroptosis switch, carriers that reprogram tumour macrophages.</p>
+      <div class="kw"><span class="tag">Scintillation</span><span class="tag">Ferroptosis</span><span class="tag">CAR-TAM</span><span class="tag">LNP</span></div>
+      <div class="go">4 projects →</div>
+    </a>
+    <a class="theme" href="#r/computational" style="--ch:var(--c3)"><span class="bar"></span>
+      <div class="k">03 · Computation</div>
+      <h3>Computational &amp; in silico modeling</h3>
+      <p>Two questions answered on a machine first: who responds to an ADC, and which molecule a particle should carry.</p>
+      <div class="kw"><span class="tag">RNA-seq</span><span class="tag">GEO</span><span class="tag">AutoDock Vina</span><span class="tag">R</span></div>
+      <div class="go">3 projects →</div>
+    </a>
+    <a class="theme" href="#r/environmental" style="--ch:var(--c4)"><span class="bar"></span>
+      <div class="k">04 · Environment</div>
+      <h3>Environmental exposure &amp; immune function</h3>
+      <p>What lead and PCBs do to the cells that present antigen — from a dish to a national exposure cohort.</p>
+      <div class="kw"><span class="tag">Lead (Pb)</span><span class="tag">MHC-I</span><span class="tag">PCB inhalation</span><span class="tag">Risk assessment</span></div>
+      <div class="go">4 projects →</div>
+    </a>
+  </div>
+</section>
+
+<!-- ============ BUILT ============ -->
+<section id="built">
+  <div class="sechead"><h2>Built in the lab</h2><span class="note">Hardware, not just assays</span></div>
+  <p class="lede" style="margin-bottom:22px">Two pieces of equipment I designed rather than ordered — both because what we needed was not in a catalogue.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Murine inhalation exposure housing</h3>
+      <div class="when2">Ankrum Lab × Adamcakova-Dodd Lab, University of Iowa · 2026</div>
+      <p>Designed the housing that delivers a controlled PCB1254 aerosol to mice, then ran the study through necropsy, multi-organ harvest, and PCR.</p>
+      <div class="figs" style="grid-template-columns:1fr">
+        <figure data-img="img/devices/inhalation-housing.jpg">
+          <div class="ph-box"><span class="pin">Photo</span><span class="what">The exposure housing itself — the built unit, ideally next to the CAD drawing or sketch</span><code>img/devices/inhalation-housing.jpg</code></div>
+          <figcaption><b>Fig.</b> Exposure chamber, as built.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="card">
+      <h3>VBG sampling adapter</h3>
+      <div class="when2">Senior Design, University of Iowa → ResearchThon Excellence Award · 2026</div>
+      <p>An adapter that minimizes air contamination during venous blood gas sampling — clinical problem to working prototype.</p>
+      <div class="figs" style="grid-template-columns:1fr">
+        <figure data-img="img/devices/vbg-adapter.jpg">
+          <div class="ph-box"><span class="pin">Photo</span><span class="what">Rhino 3D render plus the printed prototype in hand — both in one frame if possible</span><code>img/devices/vbg-adapter.jpg</code></div>
+          <figcaption><b>Fig.</b> Adapter render and printed prototype.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section id="publications">
+  <div class="sechead"><h2>Publications</h2><span class="note">3 first-author · 7 total</span></div>
+
+  <div class="pubgrp">Under review</div>
+
+  <div class="pub"><div class="idx">01</div><div>
+    <span class="au"><b>D. Chae</b>, D. del Bosque Siller, J. N. Liszewski, R. Byrd, M. V. Schrodt, R. M. Behan-Bush, and J. A. Ankrum*</span>
+    <span class="ti">Cytokine pre-licensing of mesenchymal stromal cells amplifies the efferocytic immunosuppressive response of monocytes and their macrophage progeny</span>
+    <div class="vn"><span class="dot" style="--ch:var(--c1)"></span>Under review, 2026 · <a href="#r/immunomodulation">Channel 01</a></div>
+  </div></div>
+
+  <div class="pub"><div class="idx">02</div><div>
+    <span class="au"><b>D. Chae</b>, M. Kim, Y. Y. Hwang, C. You, W. Ju, I. Noh*, and M. Kang*</span>
+    <span class="ti">Beyond ex vivo CAR-T therapies through in vivo programming and targeted delivery</span>
+    <div class="vn"><span class="dot" style="--ch:var(--c2)"></span>Review · under review, 2026 · <a href="#r/nanomaterials">Channel 02</a></div>
+  </div></div>
+
+  <div class="pub"><div class="idx">03</div><div>
+    <span class="au">J. Jeong†, <b>D. Chae</b>†, J. Lee, S. Park, M. A. Miller, and M. Kang*</span>
+    <span class="ti">Radiation-responsive nanomaterials: mechanistic foundations and emerging frontiers in cancer theranostics</span>
+    <div class="vn"><span class="dot" style="--ch:var(--c2)"></span>Review · under review, 2026 · <a href="#r/nanomaterials">Channel 02</a></div>
+  </div></div>
+
+  <div class="pubgrp">In preparation</div>
+
+  <div class="pub"><div class="idx">04</div><div>
+    <span class="au"><b>D. Chae</b> and M. Kang*</span>
+    <span class="ti">X-ray-activated scintillating nanoparticles for local uncaging of an IL-2-mimetic immunomodulator in solid tumors</span>
+    <div class="vn"><span class="dot" style="--ch:var(--c2)"></span>In preparation, 2026 · <a href="#r/nanomaterials">Channel 02</a></div>
+  </div></div>
+
+  <div class="pub"><div class="idx">05</div><div>
+    <span class="au">A. Adamcakova-Dodd, H.-J. Lehmler, X. Jing, H. Wang, A. Klingelhutz, J. A. Ankrum, <b>D. Chae</b>, D. May, and P. S. Thorne*</span>
+    <span class="ti">Subacute inhalation exposure to PCB1254 combined with a Western diet alters metabolic and pulmonary inflammatory responses in mice</span>
+    <div class="vn"><span class="dot" style="--ch:var(--c4)"></span>In preparation, 2026 · <a href="#r/environmental">Channel 04</a></div>
+  </div></div>
+
+  <div class="pub"><div class="idx">06</div><div>
+    <span class="au">S. Liu, Y. Imai, <b>D. Chae</b>, et al.</span>
+    <span class="ti">A role of alpha cell fatty acid metabolism in glucagon secretion</span>
+    <div class="vn">In preparation, 2026</div>
+  </div></div>
+
+  <div class="pub"><div class="idx">07</div><div>
+    <span class="au">J. Gong, H. Kang, J. Kang, J. Kim, Y. Jin, <b>D. Chae</b>, J. Jung, and Y. Choi*</span>
+    <span class="ti">Health effects of heavy metal exposure in Korean adults: a review of national biomonitoring data</span>
+    <div class="vn"><span class="dot" style="--ch:var(--c4)"></span>In preparation, 2026 · <a href="#r/environmental">Channel 04</a></div>
+  </div></div>
+
+  <p class="foot">† Equal contribution · * Corresponding author</p>
+</section>
+
+<!-- ============ PRESENTATIONS ============ -->
+<section id="presentations">
+  <div class="sechead"><h2>Conference presentations</h2></div>
+
+  <div class="pub"><div class="idx">01</div><div>
+    <span class="au"><b>D. Chae</b>, D. del Bosque Siller, and J. A. Ankrum</span>
+    <span class="ti">Cytokine pre-licensed MSCs elicit an enhanced efferocytic response from monocytes leading to improved T-cell suppression</span>
+    <div class="vn">ISCT 2026 Annual Meeting, International Society for Cell and Gene Therapy · abstract published in <i>Cytotherapy</i> · <a href="https://doi.org/10.1016/j.jcyt.2026.102825" target="_blank" rel="noopener">doi</a></div>
+  </div></div>
+
+  <div class="pub"><div class="idx">02</div><div>
+    <span class="au"><b>D. Chae</b></span>
+    <span class="ti">Efferocytosis of mesenchymal stromal cells potentiates an immunosuppressive monocyte phenotype that endures after macrophage differentiation</span>
+    <div class="vn">KSBM 2026, Korean Society for Biomaterials Annual Meeting · Busan, Korea · Sep 2026 · Poster</div>
+  </div></div>
+
+  <div class="pub"><div class="idx">03</div><div>
+    <span class="au">S. Liu, Y. Imai, <b>D. Chae</b>, et al.</span>
+    <span class="ti">A role of alpha cell fatty acid metabolism in glucagon secretion</span>
+    <div class="vn">Midwest Islet Club 2026 · abstract accepted</div>
+  </div></div>
+
+  <div class="pub"><div class="idx">04</div><div>
+    <span class="au"><b>D. Chae</b> and H. Yang</span>
+    <span class="ti">Non-viral intron knock-ins unlock splicing-controlled CAR-T cell therapies</span>
+    <div class="vn">K-BioX Summit 2025 · Yonsei University × Rutgers University × HTAN × SCL × G1's Lab · Seoul, May 2025 · Poster, <b>Grand Award</b></div>
+  </div></div>
+
+  <div class="pub"><div class="idx">05</div><div>
+    <span class="au"><b>D. Chae</b></span>
+    <span class="ti">Cytokine pre-licensing of mesenchymal stromal cells and monocyte efferocytosis</span>
+    <div class="vn">Research Open House 2026, College of Engineering, University of Iowa · Poster</div>
+  </div></div>
+
+  <div class="figs" style="margin-top:26px">
+    <figure data-img="img/posters/isct-2026.jpg">
+      <div class="ph-box"><span class="pin">Poster</span><span class="what">ISCT 2026 poster, full size</span><code>img/posters/isct-2026.jpg</code></div>
+      <figcaption><b>ISCT 2026</b> — link the PDF here too.</figcaption>
+    </figure>
+    <figure data-img="img/posters/kbiox-2025.jpg">
+      <div class="ph-box"><span class="pin">Poster</span><span class="what">K-BioX Summit 2025 poster (Grand Award)</span><code>img/posters/kbiox-2025.jpg</code></div>
+      <figcaption><b>K-BioX Summit 2025</b> — Grand Award.</figcaption>
+    </figure>
+    <figure data-img="img/posters/presenting.jpg">
+      <div class="ph-box"><span class="pin">Photo</span><span class="what">You presenting at the poster — mid-explanation, gesturing at a panel</span><code>img/posters/presenting.jpg</code></div>
+      <figcaption><b>Presenting</b> at Research Open House, Iowa.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ AWARDS ============ -->
+<section id="awards">
+  <div class="sechead"><h2>Awards &amp; scholarships</h2></div>
+
+  <div class="award">
+    <div><h3>President's Award, Korea Institute for Advancement of Technology (KIAT)</h3>
+    <p>Most outstanding student of the Korea–U.S. High-Tech Industry Youth Exchange Support Program.</p></div>
+    <div class="amt">May 2026</div>
+  </div>
+  <div class="award">
+    <div><h3>Minister's Award, Ministry of Trade, Industry and Energy (MOTIE)</h3>
+    <p>For science communication as a member of the 3rd KORUS 70 Press Corps, a six-member national team.</p></div>
+    <div class="amt">Jan 2026</div>
+  </div>
+  <div class="award">
+    <div><h3>Excellence Award, ResearchThon — AI BioX ConfEX Grand Summit</h3>
+    <p><i>“Development of an Adapter System to Minimize Air Contamination during Venous Blood Gas (VBG) Sampling.”</i> PHNYX · Cheiron · K-BioX Anteambulo.</p></div>
+    <div class="amt">Jan 2026</div>
+  </div>
+  <div class="award">
+    <div><h3>Grand Award, Best Poster Presentation — K-BioX Summit 2025</h3></div>
+    <div class="amt">Jun 2025</div>
+  </div>
+  <div class="award">
+    <div><h3>Final Outstanding Team, B.I.O. Biotechnology Joint Academic Society</h3>
+    <p>Korea and Yonsei University.</p></div>
+    <div class="amt">Feb 2025</div>
+  </div>
+  <div class="award">
+    <div><h3>Outstanding Team, National Climate Initiative Competition</h3>
+    <p>Ministry of Environment.</p></div>
+    <div class="amt">Aug 2024</div>
+  </div>
+  <div class="award">
+    <div><h3>Woodeok Foundation Scholarship <span class="org" style="font-weight:400;color:var(--muted)">· Hanil Cement</span></h3>
+    <p>Merit- and need-based, KRW 4,500,000 per semester over four semesters (approx. USD 13,000 total), from the junior year through graduation.</p></div>
+    <div class="amt">Mar 2025 – Grad.</div>
+  </div>
+  <div class="award">
+    <div><h3>Korea–U.S. High-Tech Industry Youth Exchange Scholarship <span class="org" style="font-weight:400;color:var(--muted)">· KIAT / MOTIE</span></h3>
+    <p>USD 9,000 for a two-semester research exchange at the University of Iowa, 3rd cohort.</p></div>
+    <div class="amt">2025 – 2026</div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="sechead"><h2>Technical proficiency</h2><span class="note">Click any card</span></div>
+  <p class="lede" style="margin-bottom:22px">Ordered by how well I can explain the method, not how often I have run it. Open one to see the raw output.</p>
+  <div class="skillgrid" id="skillgrid"></div>
+</section>
+
+<!-- ============ OUTREACH ============ -->
+<section id="outreach">
+  <div class="sechead"><h2>Science communication</h2><span class="note">Bridging the gap</span></div>
+  <p class="lede" style="margin-bottom:22px">Research that never leaves the lab helps nobody. Four years of explaining science to people who are not scientists.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Press Corps Member — KORUS 70</h3>
+      <div class="when2">Ministry of Trade, Industry and Energy · 3rd cohort, six selected nationally · 2025–2026</div>
+      <p>Video and written coverage of Korea–U.S. research exchange for a general audience — lab visits, researcher interviews, field reporting. Received the <b>Minister's Award (MOTIE)</b>.</p>
+      <div class="figs" style="grid-template-columns:1fr;margin-top:14px">
+        <figure data-img="img/outreach/korus70.jpg">
+          <div class="ph-box" style="aspect-ratio:16/9"><span class="pin">Video / photo</span><span class="what">A thumbnail from your KORUS 70 coverage, or you filming on site. Embed the YouTube playlist here.</span><code>img/outreach/korus70.jpg</code></div>
+          <figcaption><b>KORUS 70</b> — <a href="https://www.youtube.com/@cherish_1213" target="_blank" rel="noopener">watch the coverage →</a></figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Global Ambassador, SIMTOMI</h3>
+      <div class="when2">Mediark, medical AI healthcare startup · Fall 2025</div>
+      <p>Video content and marketing campaigns for a medical AI app, built around narrowing gaps in access to care. Represented the platform to international student communities.</p>
+      <div class="figs" style="grid-template-columns:1fr;margin-top:14px">
+        <figure data-img="img/outreach/simtomi.jpg">
+          <div class="ph-box" style="aspect-ratio:16/9"><span class="pin">Photo</span><span class="what">A campaign still or the app screen you produced content around</span><code>img/outreach/simtomi.jpg</code></div>
+          <figcaption><b>SIMTOMI</b> campaign work.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Independent channels</h3>
+      <div class="when2">YouTube · Brunch · Naver blog · 2024–present</div>
+      <p>Self-built channels on lab research, studying abroad, and how undergraduates actually get into a lab. Feature writer, Korea University Alumni Magazine.</p>
+      <div class="mini">
+        <a class="tag" href="https://www.youtube.com/@cherish_1213" target="_blank" rel="noopener">YouTube ↗</a>
+        <a class="tag" href="https://blog.naver.com/chaedh03" target="_blank" rel="noopener">Blog ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEACHING ============ -->
+<section id="teaching">
+  <div class="sechead"><h2>Teaching &amp; mentoring</h2><span class="note">Four continuous years</span></div>
+  <div class="entry">
+    <div>
+      <h3>Academic Consultant <span class="org">· Modeun Education</span></h3>
+      <p>Research portfolios, inquiry report design, personal statements, and admissions interviews. I build one-to-one curricula that turn current primary literature into projects a sixteen-year-old can actually run.</p>
+    </div>
+    <div class="when">2024 – Present</div>
+  </div>
+  <div class="entry">
+    <div>
+      <h3>Mathematics Instructor <span class="org">· Megastudy</span></h3>
+      <p>Over 200 students across 15 schools, online and in person. Built lecture materials, problem sets, and video content for the national e-learning platform.</p>
+    </div>
+    <div class="when">May 2022 – Dec 2024</div>
+  </div>
+  <div class="entry">
+    <div>
+      <h3>Teaching Assistant, carbon reduction education <span class="org">· COCF</span></h3>
+      <p>Ten carbon-reduction sessions at three elementary schools.</p>
+    </div>
+    <div class="when">2024 – 2025</div>
+  </div>
+  <div class="figs" style="margin-top:22px">
+    <figure data-img="img/outreach/teaching.jpg">
+      <div class="ph-box"><span class="pin">Photo</span><span class="what">You teaching — at a whiteboard, or a classroom of students looking at your slide</span><code>img/outreach/teaching.jpg</code></div>
+      <figcaption><b>Fig.</b> Classroom session.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ LIFE ============ -->
+<section id="life">
+  <div class="sechead"><h2>Beyond the lab</h2></div>
+  <div class="cards">
+    <div class="card">
+      <h3>TRUSS — Korea University student rock band</h3>
+      <div class="when2">Lead guitarist &amp; organizing committee · 2022–2024</div>
+      <p>Electric guitar across six live productions in two years, plus organizing committee for rehearsals, venue logistics, and stage production.</p>
+      <div class="figs" style="grid-template-columns:1fr;margin-top:12px">
+        <figure data-img="img/life/truss.jpg">
+          <div class="ph-box" style="aspect-ratio:16/9"><span class="pin">Photo</span><span class="what">Mid-performance, stage lighting, guitar in hand</span><code>img/life/truss.jpg</code></div>
+          <figcaption><b>Fig.</b> Live, 2024.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Volunteering</h3>
+      <div class="when2">World Vision · CHA Gangnam Medical Center · IHCO · 2024–present</div>
+      <p>120+ hours of English–Korean translation for sponsored children's letters, and workshop leadership for new volunteers. Pediatric and emergency support, plus monthly rural mobile clinic visits.</p>
+      <div class="figs" style="grid-template-columns:1fr;margin-top:12px">
+        <figure data-img="img/life/volunteer.jpg">
+          <div class="ph-box" style="aspect-ratio:16/9"><span class="pin">Photo</span><span class="what">Mobile clinic or hospital volunteering — no identifiable patients</span><code>img/life/volunteer.jpg</code></div>
+          <figcaption><b>Fig.</b> Rural mobile clinic.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Leadership</h3>
+      <div class="when2">2023–present</div>
+      <p>Project Coordinator, B.I.O. Joint Academic Society (Korea and Yonsei University), leading team BMN2 on a biomechanics project. Previously Vice President, Environmental Health Science Society, and Climate Policy Researcher at COCF.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ CONTACT ============ -->
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="cols">
+      <div><div class="lbl">Email</div><a href="mailto:chaedh1213@korea.ac.kr">chaedh1213@korea.ac.kr</a></div>
+      <div><div class="lbl">Also</div><a href="mailto:joy-chae@uiowa.edu">joy-chae@uiowa.edu</a></div>
+      <div><div class="lbl">Profiles</div>
+        <a href="https://www.linkedin.com/in/donghee-chae-546695364/" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a href="https://www.youtube.com/@cherish_1213" target="_blank" rel="noopener">YouTube</a> ·
+        <a href="https://blog.naver.com/chaedh03" target="_blank" rel="noopener">Blog</a>
+      </div>
+      <div><div class="lbl">Document</div><a href="Donghee_Chae_CV.pdf">Curriculum vitae (PDF)</a></div>
+    </div>
+    <div class="fine">© 2026 Donghee Chae · Nano-Biomedicine Lab, Korea University · synced with CV, Aug 2026</div>
+  </div>
+</footer>
+
+<!-- ============ RESEARCH DRILL-DOWN PANEL ============ -->
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+  <div class="panel-top"><div class="wrap">
+    <button class="back" id="backBtn">← All research</button>
+    <span class="back" style="margin-left:auto;color:var(--faint)" id="panelKey"></span>
+  </div></div>
+  <div class="wrap" id="panelBody"></div>
+</div>
+
+<!-- ============ SKILL MODAL ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-in">
+    <button class="x" id="modalX" aria-label="Close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+/* ---------------- data ---------------- */
+const THEMES = {
+  immunomodulation: {
+    n:"01", ch:"var(--c1)", key:"Channel 01 · Immunomodulation",
+    title:"Stem cell-based immunomodulation",
+    lede:"MSCs are already used as an immunosuppressive therapy, but much of what they do happens after they die. I work on the handoff: what a monocyte becomes once it has eaten a dying MSC, and how far that state travels.",
+    questions:[
+      "Does licensing an MSC before it dies change the immune state of the cell that clears it?",
+      "Does that state survive the transition from monocyte to macrophage?",
+      "Can it spread to macrophages that never touched an MSC?"
+    ],
+    projects:[
+      { t:"Cytokine pre-licensing of MSCs and monocyte efferocytosis",
+        where:"Ankrum Lab, University of Iowa · PI: James Ankrum · Aug 2025 – May 2026",
+        status:"First author · under review",
+        body:["Pre-licensing is the standard way to strengthen an MSC product before infusion — but it is always evaluated on the living cell. I asked what it does to the cells that clear the MSC afterwards.",
+              "Pre-licensed MSCs drove a larger efferocytic response from primary human monocytes, and the macrophages those monocytes became were more immunosuppressive, measurable as reduced T-cell proliferation."],
+        mine:"Wrote the protocols, ran the whole pipeline from primary cell isolation through multicolour flow cytometry, and led manuscript preparation. The five-colour panel (CD14, CD16, CD86, CD163, CD206) is my own design, including spillover planning and all FlowJo analysis.",
+        chips:["Primary PBMC isolation","Efferocytosis assay","5-colour flow panel","CFSE T-cell suppression","ELISA","FlowJo"],
+        figs:[
+          ["img/research/msc-efferocytosis-schematic.png","Schematic of the pre-licensing → efferocytosis → macrophage progeny axis (BioRender)","<b>Fig 1.</b> Experimental scheme."],
+          ["img/research/flow-dotplot.png","A real FlowJo dot plot with your gating strategy — this is the single best proof that you can design a panel","<b>Fig 2.</b> Gating and phenotype shift."],
+          ["img/research/tcell-suppression.png","T-cell proliferation / CFSE dilution histograms or the summary bar graph","<b>Fig 3.</b> Downstream T-cell suppression."]
+        ]},
+      { t:"MSC–macrophage co-culture: does the phenotype spread?",
+        where:"Nano-Biomedicine Lab, Korea University · independent project · Jun 2026 – present",
+        status:"Independent · in progress",
+        body:["The follow-up to the Iowa work. If an efferocytic macrophage becomes immunosuppressive, does it pull its neighbours into the same state? The current hypothesis is exosome-mediated transfer to macrophages that never touched an MSC."],
+        mine:"I wrote the project proposal and established human umbilical cord-derived MSC culture in the lab under hospital IRB approval.",
+        chips:["ucMSC culture","Co-culture","Exosome isolation","IRB protocol"],
+        figs:[
+          ["img/research/bystander-scheme.png","Diagram of direct vs bystander macrophage arms","<b>Fig 1.</b> Bystander transfer hypothesis."],
+          ["img/research/ucmsc-culture.jpg","Phase-contrast image of your ucMSC culture at passage","<b>Fig 2.</b> ucMSC, established in-house."]
+        ]},
+      { t:"Adipocyte dedifferentiation and adipose-derived ECM hydrogels",
+        where:"Ankrum Lab, University of Iowa · 2026",
+        status:"Contributing",
+        body:["Wound healing work using dedifferentiated adipocytes and adipose-derived ECM hydrogels to modulate fibroblast behaviour."],
+        mine:"Ran lipid staining (Oil Red O, BODIPY), fibroblast interaction assays, and image quantification.",
+        chips:["Oil Red O","BODIPY","ECM hydrogel","Migration assay"],
+        figs:[["img/research/adipocyte-oro.png","Oil Red O or BODIPY staining image, before/after dedifferentiation","<b>Fig.</b> Lipid staining across dedifferentiation."]]}
+    ]
+  },
+
+  nanomaterials: {
+    n:"02", ch:"var(--c2)", key:"Channel 02 · Materials",
+    title:"Regulated cell death and engineered nanomaterials",
+    lede:"A drug that works everywhere is toxic everywhere — IL-2 is the textbook case. This channel builds the particle that decides where and when the instruction arrives, and what kind of death it triggers.",
+    questions:[
+      "Can radiation itself be the trigger that switches a drug on, only inside the field?",
+      "Is it the amount of iron a cell takes in, or the amount per carrier, that decides ferroptosis?",
+      "Can a carrier reprogram the macrophages already inside a tumour instead of engineering T cells outside the body?"
+    ],
+    projects:[
+      { t:"Radiation-activated immunotherapy: scintillating nanoparticles",
+        where:"Nano-Biomedicine Lab, Korea University · with KIRAMS and Harvard Medical School · national Excellent Young Researcher grant",
+        status:"Lead on synthesis · manuscript in preparation",
+        body:["Systemic IL-2 reached the clinic and was stopped by toxicity. Keep the biology, remove the geography problem: load an inactivated IL-2-mimetic onto a particle, and let the radiation beam already aimed at the tumour switch it on.",
+              "The particle is a core/shell lanthanide scintillator (NaLuF₄:Nd/Tm@NaYF₄, LaF₃:Ce@LaF₃) that turns X-ray energy into UV. That UV cleaves the linker holding the payload inactive — so the drug switches on only inside the irradiated field."],
+        mine:"Lead the particle synthesis and authored the lab synthesis protocol. Also designed the in silico repurposing workflow used to find the IL-2-mimetic the particle will carry.",
+        chips:["Core/shell synthesis","Lanthanide doping","UV-labile linker","DLS / ELS","NanoDrop","X-ray irradiation"],
+        figs:[
+          ["img/research/scintillator-scheme.png","The full concept in one figure: X-ray → UV → linker cleavage → active drug","<b>Fig 1.</b> Radiation-triggered uncaging."],
+          ["img/research/tem-particles.png","TEM image of your core/shell particles","<b>Fig 2.</b> Core/shell nanoparticles, TEM."],
+          ["img/research/dls-distribution.png","DLS size distribution and zeta potential plot","<b>Fig 3.</b> Size distribution and surface charge."],
+          ["img/research/emission-spectrum.png","Emission spectrum under X-ray, showing the UV peak","<b>Fig 4.</b> Scintillation output."]
+        ]},
+      { t:"Iron payload as the ferroptosis switch",
+        where:"Nano-Biomedicine Lab, Korea University · supporting the inorganic nanoparticle programme",
+        status:"In progress",
+        body:["Ferroptosis is iron-dependent, and most delivery work optimizes how much particle a cell takes up. This tests a different variable: iron per internalized carrier. MSN–carboxydextran–iron oxide composites let uptake stay roughly constant while payload density varies, in MC38 colorectal carcinoma cells."],
+        mine:"Surface chemistry, particle characterization, and the full assay panel: viability, intracellular ROS, Ferrozine iron quantification.",
+        chips:["Mesoporous silica","Carboxydextran conjugation","Ferrozine assay","Intracellular ROS","CCK-8 / LDH"],
+        figs:[
+          ["img/research/msn-synthesis.png","Synthesis scheme for MSN–Cdex–IONP","<b>Fig 1.</b> Composite particle design."],
+          ["img/research/ferroptosis-viability.png","Viability / ROS dose-response comparing payload density arms","<b>Fig 2.</b> Payload density vs ferroptotic response."]
+        ]},
+      { t:"CAR-TAM: reprogramming tumour-associated macrophages",
+        where:"Nano-Biomedicine Lab, Korea University × Korea University Guro Hospital",
+        status:"First-generation formulations",
+        body:["CAR-T requires taking cells out of a patient, engineering them, and putting them back. CAR-TAM asks whether the macrophages already inside the tumour can be given a receptor in place — the subject of my first-author review."],
+        mine:"Developed first-generation LNP and PEI polyplex formulations for macrophage transfection; contributing to the second-generation programme with Guro Hospital.",
+        chips:["LNP formulation","PEI polyplex","Macrophage transfection","mRNA delivery"],
+        figs:[["img/research/cartam-scheme.png","In vivo CAR programming concept diagram from your review figure","<b>Fig.</b> In vivo macrophage programming."]]},
+      { t:"Non-viral intron knock-in for splicing-controlled CAR-T",
+        where:"K-BioX Anteambulo Research Program · PI: Siyeon Rhee, Stanford University · Mar – Jun 2025",
+        status:"Grand Award, K-BioX Summit 2025",
+        body:["A synthetic exon placed inside an intron lets splicing, rather than a constitutive promoter, govern CAR expression — tunable mRNA output with no viral vector."],
+        mine:"Designed the strategy and presented as first author. Abstract selected for the proceedings; poster received the Grand Award.",
+        chips:["Synthetic exon","Intron knock-in","Splicing control","Non-viral delivery"],
+        figs:[["img/research/intron-knockin.png","The synthetic exon / splicing control diagram from your poster","<b>Fig.</b> Splicing-controlled CAR expression."]]}
+    ]
+  },
+
+  computational: {
+    n:"03", ch:"var(--c3)", key:"Channel 03 · Computation",
+    title:"Computational and in silico modeling",
+    lede:"Two questions I would rather answer on a machine than after a year at the bench: who responds to a drug, and which molecule a particle should carry.",
+    questions:[
+      "Can trafficking biology, not just receptor level, predict who responds to an antibody-drug conjugate?",
+      "Is there an approved molecule that already does what IL-2 does?",
+      "What does the tumour immune microenvironment actually look like after irradiation?"
+    ],
+    projects:[
+      { t:"HER2-ADC response prediction from trafficking biology",
+        where:"Nano-Biomedicine Lab, Korea University × KIST molecular imaging · Jun 2026 – present",
+        status:"Analysis complete · imaging validation in progress",
+        body:["HER2 level is the standard biomarker for trastuzumab deruxtecan — but an ADC only works if it is internalized, trafficked, and cleaved. Two tumours with identical HER2 can behave differently for reasons downstream of binding.",
+              "I built an eight-module, 59-gene framework spanning receptor binding through lysosomal degradation and drug efflux, then screened fifteen GEO datasets in R. Cathepsin and ESCRT-family genes emerged as the strongest discriminators of response."],
+        mine:"Built the framework, curated the modules, wrote the R analysis, and prioritized the candidates now entering imaging validation.",
+        chips:["R","GEO / bulk RNA-seq","Differential expression","Gene module construction","Molecular imaging"],
+        figs:[
+          ["img/research/adc-modules.png","The eight-module / 59-gene framework diagram","<b>Fig 1.</b> Trafficking module framework."],
+          ["img/research/adc-heatmap.png","Heatmap or volcano plot across the fifteen GEO datasets","<b>Fig 2.</b> Candidate biomarker prioritization."]
+        ]},
+      { t:"In silico drug repurposing for an IL-2-mimetic payload",
+        where:"Nano-Biomedicine Lab, Korea University · 2026",
+        status:"Workflow designed · screening under way",
+        body:["The IL-2 receptor is a hard target: three subunits, a flat interface, and recognition driven by scattered hotspot residues rather than one pocket. Designing a peptide mimic is difficult for exactly that reason.",
+              "So search what already exists. The workflow screens an approved-drug library against AlphaFold-derived structures, uses a known binder as positive control, filters on hotspot occupancy, then narrows survivors with precision docking before anything reaches a cell."],
+        mine:"Designed the workflow with the computational team, arguing for two stages — broad virtual screening first, Rosetta-grade refinement only on the shortlist — so candidates reaching the bench are already defensible.",
+        chips:["AlphaFold structures","AutoDock Vina","Hotspot analysis","Rosetta refinement","Drug repurposing"],
+        figs:[
+          ["img/research/il2-workflow.png","The screening workflow flowchart (library → hotspot screen → candidate selection → docking → validation)","<b>Fig 1.</b> Repurposing workflow."],
+          ["img/research/docking-pose.png","A 3D docking pose render showing the ligand at the interface","<b>Fig 2.</b> Predicted binding pose."]
+        ]},
+      { t:"Tumour microenvironment remodeling after irradiation",
+        where:"Nano-Biomedicine Lab, Korea University · 2026",
+        status:"Ongoing",
+        body:["Public transcriptomic datasets analysed to map how tumour immune composition shifts after radiation — the biology the scintillating particle intervenes in."],
+        mine:"Dataset selection and analysis in R, linking material design choices to immunological endpoints.",
+        chips:["Public dataset analysis","R","Immune deconvolution"],
+        figs:[["img/research/tme-remodel.png","Immune cell composition plot before/after irradiation","<b>Fig.</b> Post-irradiation immune shift."]]}
+    ]
+  },
+
+  environmental: {
+    n:"04", ch:"var(--c4)", key:"Channel 04 · Environment",
+    title:"Environmental exposure and immune function",
+    lede:"My first degree taught me to treat the immune system as something acted on from outside. This channel runs from a dendritic cell in a dish up to a national cohort — one question at four scales.",
+    questions:[
+      "Does a dose of lead too low to kill a cell still break how that cell presents antigen?",
+      "What does inhaled PCB do to an animal already on a Western diet?",
+      "How do you turn a national disaster into a defensible risk estimate?"
+    ],
+    projects:[
+      { t:"Lead (Pb) and MHC class I cross-presentation in dendritic cells",
+        where:"Nano-Biomedicine Lab, Korea University · BRL hazardous substances project · 2026",
+        status:"Study designed",
+        body:["Low-dose lead pushes aberrant MHC class II to the macrophage surface by increasing vesicular exocytosis and autophagosome formation. What nobody has shown is whether that disturbance leaves antigen processing intact.",
+              "The study asks whether non-cytotoxic Pb impairs phagolysosomal processing, MHC class I cross-presentation, and antigen-specific CD8⁺ T-cell activation in DC2.4 dendritic cells."],
+        mine:"Designed the study and wrote the proposal: rationale, dose selection below the cytotoxic threshold, and the readout panel.",
+        chips:["DC2.4","Cross-presentation","MHC-I","CD8⁺ T-cell activation","Autophagy","Phagolysosome"],
+        figs:[
+          ["img/research/pb-crosspresentation.png","Diagram of the antigen processing pathway with the Pb intervention point marked","<b>Fig 1.</b> Where lead is hypothesized to act."],
+          ["img/research/lysotracker.png","LysoTracker / confocal image of vesicular compartments","<b>Fig 2.</b> Phagolysosomal compartment imaging."]
+        ]},
+      { t:"PCB1254 inhalation with a Western diet",
+        where:"Ankrum Lab × Adamcakova-Dodd Lab, University of Iowa · 2026",
+        status:"Manuscript in preparation",
+        body:["Most PCB toxicology uses oral dosing. This study used inhalation, combined with a Western diet, to read metabolic and pulmonary inflammatory endpoints together."],
+        mine:"Designed the inhalation exposure housing, ran the study, and performed necropsy and multi-organ harvest — lung, liver, kidney, heart — through nucleic acid extraction and PCR.",
+        chips:["Inhalation exposure","Necropsy","Multi-organ harvest","RNA extraction","qPCR"],
+        figs:[
+          ["img/devices/inhalation-housing.jpg","The exposure housing you designed","<b>Fig 1.</b> Exposure system, as built."],
+          ["img/research/pcb-endpoints.png","Organ-level inflammatory or metabolic endpoint figure","<b>Fig 2.</b> Multi-organ endpoints."]
+        ]},
+      { t:"Humidifier Disinfectant Incident: national risk assessment",
+        where:"ChEEHR Lab, Korea University · PI: Yoonhyung Choi · Mar – Sep 2024",
+        status:"Contributed to national assessment",
+        body:["Exposure data from one of Korea's largest environmental health disasters, analysed as part of the team supporting national risk assessment.",
+              "In the same period I completed the government-certified Environmental Health Associate programme and led a national GTX rail survey and statistical report for the Ministry of Land, Infrastructure and Transport."],
+        mine:"Exposure data analysis and statistical reporting.",
+        chips:["Exposure assessment","Epidemiology","SPSS","Survey design"],
+        figs:[["img/research/exposure-assessment.png","An exposure distribution or risk characterization figure","<b>Fig.</b> Exposure distribution."]]},
+      { t:"Heavy metal biomonitoring in Korean adults",
+        where:"ChEEHR Lab, Korea University · manuscript in preparation",
+        status:"Co-author",
+        body:["A review of national biomonitoring data on blood and urinary heavy metal levels and associated health effects in Korean adults."],
+        mine:"Literature synthesis and data compilation.",
+        chips:["Biomonitoring","Systematic review","Cohort data"],
+        figs:[]}
+    ]
+  }
+};
+
+const SKILLS = [
+  { t:"Immunology & cell therapy assays", lvl:"Core", s:"Efferocytosis, T-cell suppression, macrophage phenotyping",
+    d:"Efferocytosis assays, T-cell suppression by CFSE dilution, macrophage polarization and phenotyping, migration assays, Annexin V/PI, LDH and CCK-8 viability, intracellular ROS, immunostaining.",
+    chips:["Efferocytosis","CFSE suppression","Polarization","Annexin V/PI","CCK-8 / LDH","ROS"],
+    figs:[["img/skills/efferocytosis.png","Efferocytosis assay image — labelled apoptotic cells inside a macrophage","Efferocytosis readout."],
+          ["img/skills/cfse.png","CFSE dilution histograms","T-cell suppression assay."]]},
+
+  { t:"Cell culture & primary cells", lvl:"Core", s:"Primary human isolation, MSC, iPSC, macrophage lines",
+    d:"Human umbilical cord-derived MSC, primary PBMC and monocyte isolation, adipocyte dedifferentiation, THP-1 and THP-1-derived macrophages, DC2.4, NR8383, cardiomyocytes, iPSC.",
+    chips:["ucMSC","PBMC / monocyte isolation","THP-1","DC2.4","NR8383","iPSC"],
+    figs:[["img/skills/culture.jpg","You at the biosafety cabinet, or a phase-contrast image of a healthy culture","Primary culture."]]},
+
+  { t:"Flow cytometry & panel design", lvl:"Core", s:"Multicolour panels, CytoFLEX, full FlowJo pipeline",
+    d:"Panel design accounting for excitation, emission and spillover; BD and CytoFLEX operation; compensation; full FlowJo analysis. The five-colour monocyte/macrophage panel in my first-author project is my own design.",
+    chips:["Panel design","Spillover planning","CytoFLEX","Compensation","FlowJo"],
+    figs:[["img/skills/panel-design.png","Your panel design sheet — fluorophore, laser and filter assignments","Panel design worksheet."],
+          ["img/skills/cytoflex.jpg","The CytoFLEX you ran, or you at the instrument","Instrument."],
+          ["img/skills/flowjo.png","FlowJo gating tree screenshot","Analysis pipeline."]]},
+
+  { t:"Immunoassays", lvl:"Core", s:"ELISA, including kit-free assays built from scratch",
+    d:"ELISA including kit-free assays assembled from individually sourced antibody pairs and coating antigens, indirect competitive ELISA development, Bradford and BCA, Zeba desalting and dialysis.",
+    chips:["Kit-free ELISA","Competitive ELISA","Bradford / BCA","Zeba desalting","Dialysis"],
+    figs:[["img/skills/elisa.jpg","An ELISA plate mid-development, or your standard curve","Kit-free ELISA."]]},
+
+  { t:"In vivo & molecular biology", lvl:"Working", s:"Inhalation exposure, necropsy, qPCR",
+    d:"Murine inhalation exposure system design and operation, whole-animal exposure studies, necropsy and multi-organ harvest, tissue processing through nucleic acid extraction; RT-PCR and qPCR, primer design, electroporation.",
+    chips:["Inhalation exposure","Necropsy","Organ harvest","RNA extraction","RT-qPCR","Electroporation"],
+    figs:[["img/devices/inhalation-housing.jpg","The exposure housing you designed","Exposure system."]]},
+
+  { t:"Nanomaterial synthesis", lvl:"Working", s:"Core/shell scintillators, silica, iron oxide, LNP",
+    d:"Core/shell lanthanide scintillating nanoparticles, mesoporous silica and iron oxide nanoparticles, carboxydextran conjugation and surface functionalization (APTES, maleimide, thiol), LNP and PEI polyplex formulation, DLS/ELS, NanoDrop, Ferrozine assay.",
+    chips:["Core/shell synthesis","Mesoporous silica","Surface chemistry","LNP / PEI","DLS / ELS","Ferrozine"],
+    figs:[["img/skills/synthesis-bench.jpg","Your synthesis setup — heating block, stirring, glassware","Synthesis bench."],
+          ["img/skills/dls.png","DLS output screen","Size distribution."]]},
+
+  { t:"Imaging", lvl:"Working", s:"Confocal, live-cell trackers, lipid staining",
+    d:"Confocal microscopy, fluorescence live-cell imaging with membrane and organelle trackers (DiO, LysoTracker, GFP/DAPI), lipid staining with Oil Red O and BODIPY.",
+    chips:["Confocal","LysoTracker","DiO","Oil Red O","BODIPY","ImageJ"],
+    figs:[["img/skills/confocal.png","Your best confocal image","Confocal imaging."]]},
+
+  { t:"Bioinformatics", lvl:"Working", s:"R, bulk RNA-seq, GEO datasets, ADsP certified",
+    d:"R for bulk RNA-seq and public GEO dataset analysis, differential expression, gene module construction; MATLAB, SPSS, cohort study design. ADsP certified, Korea Data Agency, 2025.",
+    chips:["R","GEO datasets","Differential expression","MATLAB","SPSS","ADsP"],
+    figs:[["img/skills/r-analysis.png","A plot you generated in R, with the code visible if possible","R analysis."]]},
+
+  { t:"In silico drug discovery", lvl:"Developing", s:"AlphaFold structures, docking, virtual screening",
+    d:"Structure-based drug repurposing: AlphaFold-derived receptor structures, hotspot identification, AutoDock Vina virtual screening, Rosetta refinement to narrow candidates before wet-lab validation.",
+    chips:["AlphaFold","AutoDock Vina","Hotspot analysis","Rosetta","Drug repurposing"],
+    figs:[["img/skills/docking.png","Docking pose render","Molecular docking."]]},
+
+  { t:"Design & visualization", lvl:"Working", s:"Rhino 3D, BioRender, ImageJ, Adobe",
+    d:"Rhino 3D for cellular structures, medical devices and biomechanical components for 3D printing; BioRender for scientific figures; ImageJ; Affinity and Adobe for video and layout.",
+    chips:["Rhino 3D","3D printing","BioRender","ImageJ","Adobe"],
+    figs:[["img/skills/rhino.png","A Rhino 3D model screenshot","CAD modelling."]]}
+];
+
+/* ---------------- figure placeholder → real image swap ---------------- */
+function phHTML(src, what, cap){
+  return '<figure data-img="'+src+'">'+
+    '<div class="ph-box"><span class="plus">+</span><span class="pin">Figure</span><span class="what">'+what+'</span><code>'+src+'</code></div>'+
+    (cap?'<figcaption>'+cap+'</figcaption>':'')+'</figure>';
+}
+function hydrate(scope){
+  (scope||document).querySelectorAll('figure[data-img]').forEach(function(f){
+    if(f.dataset.done) return;
+    var src=f.dataset.img, im=new Image();
+    im.onload=function(){
+      var box=f.querySelector('.ph-box');
+      if(box){ im.alt=f.querySelector('figcaption')?f.querySelector('figcaption').textContent:''; box.replaceWith(im); }
+      f.dataset.done=1;
+    };
+    im.src=src;
+  });
+}
+
+/* ---------------- research panel ---------------- */
+var panel=document.getElementById('panel'),
+    pBody=document.getElementById('panelBody'),
+    pKey=document.getElementById('panelKey');
+
+function renderTheme(id){
+  var T=THEMES[id]; if(!T) return false;
+  pKey.textContent=T.key;
+  var h='<div class="panel-hd" style="--ch:'+T.ch+'">'+
+    '<div class="k">Channel '+T.n+'</div><h2 id="panelTitle">'+T.title+'</h2><p>'+T.lede+'</p></div>';
+  h+='<ul class="qs" style="--ch:'+T.ch+'"><div class="lbl">Questions this channel asks</div>';
+  T.questions.forEach(function(q){ h+='<li>'+q+'</li>'; });
+  h+='</ul>';
+  T.projects.forEach(function(p){
+    h+='<article class="proj" style="--ch:'+T.ch+'">';
+    h+='<div class="proj-hd"><div><h3>'+p.t+'</h3><div class="where">'+p.where+'</div></div>'+
+       '<div class="when"><span class="status'+(/prep|progress|design|under way/i.test(p.status)?' q':'')+'">'+p.status+'</span></div></div>';
+    p.body.forEach(function(b){ h+='<p class="body">'+b+'</p>'; });
+    if(p.mine){ h+='<div class="mine"><div class="lbl">What I did</div><p>'+p.mine+'</p></div>'; }
+    if(p.chips&&p.chips.length){ h+='<div class="chips">'+p.chips.map(function(c){return '<span class="tag">'+c+'</span>';}).join('')+'</div>'; }
+    if(p.figs&&p.figs.length){ h+='<div class="figs">'+p.figs.map(function(f){return phHTML(f[0],f[1],f[2]);}).join('')+'</div>'; }
+    h+='</article>';
+  });
+  pBody.innerHTML=h;
+  hydrate(pBody);
+  panel.classList.add('open');
+  panel.scrollTop=0;
+  document.body.style.overflow='hidden';
+  return true;
+}
+function closePanel(){
+  panel.classList.remove('open');
+  document.body.style.overflow='';
+  if(location.hash.indexOf('#r/')===0){ history.pushState(null,'','#research'); }
+}
+document.getElementById('backBtn').addEventListener('click',closePanel);
+
+function route(){
+  var h=location.hash;
+  if(h.indexOf('#r/')===0){
+    if(renderTheme(h.slice(3))) return;
+  }
+  panel.classList.remove('open');
+  document.body.style.overflow='';
+}
+window.addEventListener('hashchange',route);
+route();
+
+/* ---------------- skills ---------------- */
+var grid=document.getElementById('skillgrid');
+SKILLS.forEach(function(s,i){
+  var b=document.createElement('button');
+  b.className='skill'; b.type='button'; b.dataset.i=i;
+  b.setAttribute('aria-label','Open '+s.t);
+  b.innerHTML='<span class="txt"><h3>'+s.t+'</h3><span class="lv">'+s.s+'</span></span><span class="plusbtn" aria-hidden="true">+</span>';
+  grid.appendChild(b);
+});
+var modal=document.getElementById('modal'), mBody=document.getElementById('modalBody');
+grid.addEventListener('click',function(e){
+  var b=e.target.closest('.skill'); if(!b) return;
+  var s=SKILLS[+b.dataset.i];
+  var h='<h3>'+s.t+'</h3><div class="sub">'+s.lvl+'</div><p class="d">'+s.d+'</p>';
+  if(s.chips&&s.chips.length){ h+='<div class="chips">'+s.chips.map(function(c){return '<span class="tag">'+c+'</span>';}).join('')+'</div>'; }
+  if(s.figs&&s.figs.length){ h+='<div class="figs">'+s.figs.map(function(f){return phHTML(f[0],f[1],f[2]);}).join('')+'</div>'; }
+  mBody.innerHTML=h; hydrate(mBody);
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+});
+function closeModal(){ modal.classList.remove('open'); if(!panel.classList.contains('open')) document.body.style.overflow=''; }
+document.getElementById('modalX').addEventListener('click',closeModal);
+modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape') return;
+  if(modal.classList.contains('open')) closeModal();
+  else if(panel.classList.contains('open')) closePanel();
+});
+
+/* ---------------- nav highlight ---------------- */
+var secs=[].slice.call(document.querySelectorAll('main section, footer#contact')),
+    lnks=[].slice.call(document.querySelectorAll('.nav a.lnk'));
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var id=en.target.id;
+      lnks.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href')==='#'+id); });
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ io.observe(s); });
+}
+
+hydrate(document);
+</script>
+</body>
+</html>
